@@ -1,5 +1,7 @@
 resources:
   - ../../base
 namePrefix: dev-
-
+replicas:
+  - name: web
+    count: 3
 ##
