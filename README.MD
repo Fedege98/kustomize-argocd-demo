@@ -43,3 +43,4 @@ Il comando stampa il YAML finale senza applicarlo al cluster.
 1. Modifica il `kustomization.yaml` dell'overlay (o la base, se la modifica vale per tutti).
 2. `git commit` + `git push`.
 3. In Argo CD: **Refresh**, poi **Sync**.
+
